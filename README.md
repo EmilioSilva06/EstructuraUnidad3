@@ -6,7 +6,7 @@
 
 Nombre: Luis Emilio Coronado Silva
 
-Número de control: 25410149
+Número de control: 25410163
 
 Carrera: Ingeniería en Sistemas Computacionales
 
