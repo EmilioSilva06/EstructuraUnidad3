@@ -1,9 +1,9 @@
 # Estructuras de Datos
 ## Proyecto 6 .Sistemas de reproduccion de musicas
 ### Datos del alumno
-Nombre: Diego Alexander Nevarez Rodriguez
+Nombre: Luis Emilio Coronado Silva
 
-Número de control: 25410149
+Número de control: 25410163
 
 Carrera: Ingeniería en Sistemas Computacionales
 
