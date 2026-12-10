@@ -1,9 +1,9 @@
 # Estructuras de Datos
 ## Proyecto 1. Sistema de pacientes de una clinica
 ## Datos del alumno
-Nombre: Diego Alexander Nevarez Rodriguez
+Nombre: Luis Emilio Coronado Silva
 
-Número de control: 25410149
+Número de control: 25410163
 
 Carrera: Ingeniería en Sistemas Computacionales
 
